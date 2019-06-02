@@ -1,1 +1,0 @@
-Here I will place some examples of how to use `spectra`
