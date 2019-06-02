@@ -1,8 +1,6 @@
 This is a test to produce synchrotron emissivity, self-absorption and intensity from an emitting blob
 
 ```python
-import matplotlib as mpl
-mpl.use('Qt5Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 import SAPyto.magnetobrem as mbs
